@@ -1,0 +1,56 @@
+[
+  {
+    "name": "idle",
+    "packed_offset": 0,
+    "packed_length": 404,
+    "anchor": [
+      24,
+      47
+    ]
+  },
+  {
+    "name": "high_ready",
+    "packed_offset": 404,
+    "packed_length": 355,
+    "anchor": [
+      24,
+      47
+    ]
+  },
+  {
+    "name": "high_attack",
+    "packed_offset": 759,
+    "packed_length": 420,
+    "anchor": [
+      24,
+      47
+    ]
+  },
+  {
+    "name": "low_attack",
+    "packed_offset": 1179,
+    "packed_length": 465,
+    "anchor": [
+      24,
+      47
+    ]
+  },
+  {
+    "name": "recover",
+    "packed_offset": 1644,
+    "packed_length": 315,
+    "anchor": [
+      24,
+      47
+    ]
+  },
+  {
+    "name": "death",
+    "packed_offset": 1959,
+    "packed_length": 154,
+    "anchor": [
+      24,
+      47
+    ]
+  }
+]

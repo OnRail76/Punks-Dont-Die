@@ -1,0 +1,110 @@
+[
+  {
+    "nombre": "marcha_1_D",
+    "id": 12,
+    "direccion": "D",
+    "banco": 7,
+    "direccion_RAM": "0xf3ae",
+    "bytes": 262,
+    "alias": false
+  },
+  {
+    "nombre": "marcha_1_I",
+    "id": 12,
+    "direccion": "I",
+    "banco": 7,
+    "direccion_RAM": "0xf4b4",
+    "bytes": 262,
+    "alias": false
+  },
+  {
+    "nombre": "marcha_2_D",
+    "id": 13,
+    "direccion": "D",
+    "banco": 7,
+    "direccion_RAM": "0xf5ba",
+    "bytes": 252,
+    "alias": false
+  },
+  {
+    "nombre": "marcha_2_I",
+    "id": 13,
+    "direccion": "I",
+    "banco": 7,
+    "direccion_RAM": "0xf6b6",
+    "bytes": 252,
+    "alias": false
+  },
+  {
+    "nombre": "marcha_3_D",
+    "id": 14,
+    "direccion": "D",
+    "banco": 7,
+    "direccion_RAM": "0xf3ae",
+    "bytes": 262,
+    "alias": true
+  },
+  {
+    "nombre": "marcha_3_I",
+    "id": 14,
+    "direccion": "I",
+    "banco": 7,
+    "direccion_RAM": "0xf4b4",
+    "bytes": 262,
+    "alias": true
+  },
+  {
+    "nombre": "marcha_4_D",
+    "id": 15,
+    "direccion": "D",
+    "banco": 7,
+    "direccion_RAM": "0xf5ba",
+    "bytes": 252,
+    "alias": true
+  },
+  {
+    "nombre": "marcha_4_I",
+    "id": 15,
+    "direccion": "I",
+    "banco": 7,
+    "direccion_RAM": "0xf6b6",
+    "bytes": 252,
+    "alias": true
+  },
+  {
+    "nombre": "agarre_D",
+    "id": 16,
+    "direccion": "D",
+    "banco": 7,
+    "direccion_RAM": "0xf7b2",
+    "bytes": 295,
+    "alias": false
+  },
+  {
+    "nombre": "agarre_I",
+    "id": 16,
+    "direccion": "I",
+    "banco": 7,
+    "direccion_RAM": "0xf8d9",
+    "bytes": 295,
+    "alias": false
+  },
+  {
+    "nombre": "caida_D",
+    "id": 17,
+    "direccion": "D",
+    "banco": 7,
+    "direccion_RAM": "0xfa00",
+    "bytes": 146,
+    "alias": false
+  },
+  {
+    "nombre": "caida_I",
+    "id": 17,
+    "direccion": "I",
+    "banco": 7,
+    "direccion_RAM": "0xfa92",
+    "bytes": 146,
+    "alias": false
+  }
+]

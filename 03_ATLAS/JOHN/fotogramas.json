@@ -1,0 +1,38 @@
+[
+  {
+    "nombre": "idle",
+    "banco": 6,
+    "offset": 10007,
+    "bytes": 354
+  },
+  {
+    "nombre": "windup",
+    "banco": 6,
+    "offset": 6941,
+    "bytes": 411
+  },
+  {
+    "nombre": "high_attack",
+    "banco": 6,
+    "offset": 8154,
+    "bytes": 389
+  },
+  {
+    "nombre": "low_attack",
+    "banco": 6,
+    "offset": 11063,
+    "bytes": 336
+  },
+  {
+    "nombre": "hit",
+    "banco": 6,
+    "offset": 10714,
+    "bytes": 349
+  },
+  {
+    "nombre": "death",
+    "banco": 6,
+    "offset": 14058,
+    "bytes": 218
+  }
+]

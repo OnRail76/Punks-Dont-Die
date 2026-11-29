@@ -1,0 +1,74 @@
+[
+  {
+    "name": "run1_R",
+    "packed_offset": 0,
+    "packed_length": 310,
+    "anchor": [
+      24,
+      47
+    ]
+  },
+  {
+    "name": "run2_R",
+    "packed_offset": 310,
+    "packed_length": 304,
+    "anchor": [
+      24,
+      47
+    ]
+  },
+  {
+    "name": "walk1_L",
+    "packed_offset": 614,
+    "packed_length": 333,
+    "anchor": [
+      24,
+      47
+    ]
+  },
+  {
+    "name": "walk2_L",
+    "packed_offset": 947,
+    "packed_length": 299,
+    "anchor": [
+      24,
+      47
+    ]
+  },
+  {
+    "name": "aim2_L",
+    "packed_offset": 1246,
+    "packed_length": 353,
+    "anchor": [
+      24,
+      47
+    ]
+  },
+  {
+    "name": "shot2_L",
+    "packed_offset": 1599,
+    "packed_length": 399,
+    "anchor": [
+      24,
+      47
+    ]
+  },
+  {
+    "name": "death3_L",
+    "packed_offset": 1998,
+    "packed_length": 208,
+    "anchor": [
+      24,
+      47
+    ]
+  },
+  {
+    "name": "death4_L",
+    "packed_offset": 2206,
+    "packed_length": 149,
+    "anchor": [
+      24,
+      47
+    ]
+  }
+]

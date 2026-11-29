@@ -1,0 +1,50 @@
+[
+  {
+    "nombre": "walk1_L",
+    "banco": 6,
+    "offset": 11399,
+    "bytes": 333
+  },
+  {
+    "nombre": "walk2_L",
+    "banco": 6,
+    "offset": 13311,
+    "bytes": 299
+  },
+  {
+    "nombre": "aim2_L",
+    "banco": 6,
+    "offset": 10361,
+    "bytes": 353
+  },
+  {
+    "nombre": "shot2_L",
+    "banco": 4,
+    "offset": 15981,
+    "bytes": 399
+  },
+  {
+    "nombre": "run1_R",
+    "banco": 6,
+    "offset": 12697,
+    "bytes": 310
+  },
+  {
+    "nombre": "run2_R",
+    "banco": 6,
+    "offset": 13007,
+    "bytes": 304
+  },
+  {
+    "nombre": "death3_L",
+    "banco": 6,
+    "offset": 14490,
+    "bytes": 208
+  },
+  {
+    "nombre": "death4_L",
+    "banco": 6,
+    "offset": 15048,
+    "bytes": 149
+  }
+]

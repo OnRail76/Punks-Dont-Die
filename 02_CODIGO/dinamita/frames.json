@@ -1,0 +1,65 @@
+[
+  {
+    "name": "fall",
+    "packed_offset": 0,
+    "packed_length": 115,
+    "anchor": [
+      24,
+      47
+    ]
+  },
+  {
+    "name": "fuse1",
+    "packed_offset": 115,
+    "packed_length": 118,
+    "anchor": [
+      24,
+      47
+    ]
+  },
+  {
+    "name": "fuse2",
+    "packed_offset": 233,
+    "packed_length": 130,
+    "anchor": [
+      24,
+      47
+    ]
+  },
+  {
+    "name": "warning",
+    "packed_offset": 363,
+    "packed_length": 196,
+    "anchor": [
+      24,
+      47
+    ]
+  },
+  {
+    "name": "blast",
+    "packed_offset": 559,
+    "packed_length": 458,
+    "anchor": [
+      24,
+      47
+    ]
+  },
+  {
+    "name": "smoke1",
+    "packed_offset": 1017,
+    "packed_length": 368,
+    "anchor": [
+      24,
+      47
+    ]
+  },
+  {
+    "name": "smoke2",
+    "packed_offset": 1385,
+    "packed_length": 214,
+    "anchor": [
+      24,
+      47
+    ]
+  }
+]

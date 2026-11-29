@@ -1,0 +1,38 @@
+[
+  {
+    "nombre": "idle",
+    "banco": 6,
+    "offset": 8543,
+    "bytes": 382
+  },
+  {
+    "nombre": "energy_ready",
+    "banco": 6,
+    "offset": 9293,
+    "bytes": 359
+  },
+  {
+    "nombre": "energy1",
+    "banco": 6,
+    "offset": 11732,
+    "bytes": 328
+  },
+  {
+    "nombre": "energy2",
+    "banco": 6,
+    "offset": 12060,
+    "bytes": 322
+  },
+  {
+    "nombre": "hit",
+    "banco": 6,
+    "offset": 7756,
+    "bytes": 398
+  },
+  {
+    "nombre": "death",
+    "banco": 6,
+    "offset": 15560,
+    "bytes": 114
+  }
+]

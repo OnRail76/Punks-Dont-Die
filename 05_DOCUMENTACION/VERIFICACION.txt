@@ -1,0 +1,19 @@
+PUNKS DON'T DIE V1.0 — 29/11/2026
+
+TAP aprobada y reconstruida: 88632 bytes.
+SHA-256: 4ca6c0be874a6d053fc5e33560e1572153712b32dbe9d1ed047f65edfc638458
+
+Resultado reconstrucción: idéntica byte por byte.
+Python: 3.13.5
+NumPy: 2.3.5
+Pillow: 12.3.0
+SciPy: 1.17.0
+
+PASS phase 1 exact pixels, 4px intermediate scroll, boss, defeat and progression
+PASS phase 2 exact pixels, 4px intermediate scroll, boss, defeat and progression
+PASS phase 3 exact pixels, 4px intermediate scroll, boss, defeat and progression
+PASS title selector 1–3, cheat, invulnerability
+PASS GAME OVER 150 HALTs and lossless title restore
+PASS: 8 valid nonempty TAP files; victory AY 12 steps, stops once.
+
+Alcance: simulación de instrucciones y estructura TAP; no validación independiente de carga ROM, audio ni ciclos ULA.

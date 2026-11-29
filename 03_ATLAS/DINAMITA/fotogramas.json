@@ -1,0 +1,44 @@
+[
+  {
+    "nombre": "fall",
+    "banco": 6,
+    "offset": 15445,
+    "bytes": 115
+  },
+  {
+    "nombre": "fuse1",
+    "banco": 6,
+    "offset": 15327,
+    "bytes": 118
+  },
+  {
+    "nombre": "fuse2",
+    "banco": 6,
+    "offset": 15197,
+    "bytes": 130
+  },
+  {
+    "nombre": "warning",
+    "banco": 6,
+    "offset": 14698,
+    "bytes": 196
+  },
+  {
+    "nombre": "blast",
+    "banco": 6,
+    "offset": 5613,
+    "bytes": 458
+  },
+  {
+    "nombre": "smoke1",
+    "banco": 6,
+    "offset": 8925,
+    "bytes": 368
+  },
+  {
+    "nombre": "smoke2",
+    "banco": 6,
+    "offset": 14276,
+    "bytes": 214
+  }
+]

@@ -1,0 +1,236 @@
+[
+  {
+    "nombre": "guardia_D",
+    "id": 0,
+    "direccion": "D",
+    "banco": 7,
+    "direccion_RAM": "0xdb00",
+    "bytes": 291,
+    "alias": false
+  },
+  {
+    "nombre": "guardia_I",
+    "id": 0,
+    "direccion": "I",
+    "banco": 7,
+    "direccion_RAM": "0xdc23",
+    "bytes": 291,
+    "alias": false
+  },
+  {
+    "nombre": "marcha_1_D",
+    "id": 1,
+    "direccion": "D",
+    "banco": 7,
+    "direccion_RAM": "0xdd46",
+    "bytes": 291,
+    "alias": false
+  },
+  {
+    "nombre": "marcha_1_I",
+    "id": 1,
+    "direccion": "I",
+    "banco": 7,
+    "direccion_RAM": "0xde69",
+    "bytes": 291,
+    "alias": false
+  },
+  {
+    "nombre": "marcha_2_D",
+    "id": 2,
+    "direccion": "D",
+    "banco": 7,
+    "direccion_RAM": "0xdf8c",
+    "bytes": 269,
+    "alias": false
+  },
+  {
+    "nombre": "marcha_2_I",
+    "id": 2,
+    "direccion": "I",
+    "banco": 7,
+    "direccion_RAM": "0xe099",
+    "bytes": 269,
+    "alias": false
+  },
+  {
+    "nombre": "marcha_3_D",
+    "id": 3,
+    "direccion": "D",
+    "banco": 7,
+    "direccion_RAM": "0xe1a6",
+    "bytes": 229,
+    "alias": false
+  },
+  {
+    "nombre": "marcha_3_I",
+    "id": 3,
+    "direccion": "I",
+    "banco": 7,
+    "direccion_RAM": "0xe28b",
+    "bytes": 229,
+    "alias": false
+  },
+  {
+    "nombre": "marcha_4_D",
+    "id": 4,
+    "direccion": "D",
+    "banco": 7,
+    "direccion_RAM": "0xe370",
+    "bytes": 257,
+    "alias": false
+  },
+  {
+    "nombre": "marcha_4_I",
+    "id": 4,
+    "direccion": "I",
+    "banco": 7,
+    "direccion_RAM": "0xe471",
+    "bytes": 257,
+    "alias": false
+  },
+  {
+    "nombre": "golpe_D",
+    "id": 5,
+    "direccion": "D",
+    "banco": 7,
+    "direccion_RAM": "0xe572",
+    "bytes": 271,
+    "alias": false
+  },
+  {
+    "nombre": "golpe_I",
+    "id": 5,
+    "direccion": "I",
+    "banco": 7,
+    "direccion_RAM": "0xe681",
+    "bytes": 271,
+    "alias": false
+  },
+  {
+    "nombre": "agachado_D",
+    "id": 6,
+    "direccion": "D",
+    "banco": 7,
+    "direccion_RAM": "0xe790",
+    "bytes": 235,
+    "alias": false
+  },
+  {
+    "nombre": "agachado_I",
+    "id": 6,
+    "direccion": "I",
+    "banco": 7,
+    "direccion_RAM": "0xe87b",
+    "bytes": 235,
+    "alias": false
+  },
+  {
+    "nombre": "patada_baja_D",
+    "id": 7,
+    "direccion": "D",
+    "banco": 7,
+    "direccion_RAM": "0xe966",
+    "bytes": 277,
+    "alias": false
+  },
+  {
+    "nombre": "patada_baja_I",
+    "id": 7,
+    "direccion": "I",
+    "banco": 7,
+    "direccion_RAM": "0xea7b",
+    "bytes": 277,
+    "alias": false
+  },
+  {
+    "nombre": "salto_D",
+    "id": 8,
+    "direccion": "D",
+    "banco": 7,
+    "direccion_RAM": "0xeb90",
+    "bytes": 258,
+    "alias": false
+  },
+  {
+    "nombre": "salto_I",
+    "id": 8,
+    "direccion": "I",
+    "banco": 7,
+    "direccion_RAM": "0xec92",
+    "bytes": 258,
+    "alias": false
+  },
+  {
+    "nombre": "patada_aerea_D",
+    "id": 9,
+    "direccion": "D",
+    "banco": 7,
+    "direccion_RAM": "0xed94",
+    "bytes": 232,
+    "alias": false
+  },
+  {
+    "nombre": "patada_aerea_I",
+    "id": 9,
+    "direccion": "I",
+    "banco": 7,
+    "direccion_RAM": "0xee7c",
+    "bytes": 232,
+    "alias": false
+  },
+  {
+    "nombre": "agarre_D",
+    "id": 10,
+    "direccion": "D",
+    "banco": 7,
+    "direccion_RAM": "0xef64",
+    "bytes": 258,
+    "alias": false
+  },
+  {
+    "nombre": "agarre_I",
+    "id": 10,
+    "direccion": "I",
+    "banco": 7,
+    "direccion_RAM": "0xf066",
+    "bytes": 258,
+    "alias": false
+  },
+  {
+    "nombre": "victoria_D",
+    "id": 11,
+    "direccion": "D",
+    "banco": 7,
+    "direccion_RAM": "0xf168",
+    "bytes": 291,
+    "alias": false
+  },
+  {
+    "nombre": "victoria_I",
+    "id": 11,
+    "direccion": "I",
+    "banco": 7,
+    "direccion_RAM": "0xf28b",
+    "bytes": 291,
+    "alias": false
+  },
+  {
+    "nombre": "muerte_D",
+    "id": 18,
+    "direccion": "D",
+    "banco": 7,
+    "direccion_RAM": "0xfb24",
+    "bytes": 101,
+    "alias": false
+  },
+  {
+    "nombre": "muerte_I",
+    "id": 18,
+    "direccion": "I",
+    "banco": 7,
+    "direccion_RAM": "0xfb89",
+    "bytes": 101,
+    "alias": false
+  }
+]

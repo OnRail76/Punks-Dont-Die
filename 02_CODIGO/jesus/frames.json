@@ -1,0 +1,56 @@
+[
+  {
+    "name": "idle",
+    "packed_offset": 0,
+    "packed_length": 382,
+    "anchor": [
+      24,
+      47
+    ]
+  },
+  {
+    "name": "energy_ready",
+    "packed_offset": 382,
+    "packed_length": 359,
+    "anchor": [
+      24,
+      47
+    ]
+  },
+  {
+    "name": "energy1",
+    "packed_offset": 741,
+    "packed_length": 328,
+    "anchor": [
+      24,
+      47
+    ]
+  },
+  {
+    "name": "energy2",
+    "packed_offset": 1069,
+    "packed_length": 322,
+    "anchor": [
+      24,
+      47
+    ]
+  },
+  {
+    "name": "hit",
+    "packed_offset": 1391,
+    "packed_length": 398,
+    "anchor": [
+      24,
+      47
+    ]
+  },
+  {
+    "name": "death",
+    "packed_offset": 1789,
+    "packed_length": 114,
+    "anchor": [
+      24,
+      47
+    ]
+  }
+]
