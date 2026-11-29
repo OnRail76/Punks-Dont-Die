@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="04_ARTE/CARATULA_OFICIAL_HD.png" alt="PUNKS DON&#39;T DIE — Carátula oficial ZX Spectrum 128K" width="460">
+</p>
+
 # PUNKS DON'T DIE — V1.0 oficial
 
 **ZX Spectrum 128K · Tony C. Ware · 2026**
